@@ -1,17 +1,19 @@
-3D Scanner Pro 0.4.1 - korjattu PWA-testiversio
+3D Scanner Pro 0.5.0 - testiversio
 
-Korjaukset:
-- HTML-sivulle lisätty puuttuvat laaduntarkistus-, mitta-, canvas- ja STL-elementit.
-- 3D-laatikkomallia voi pyörittää sormella ja sen mittoja muuttaa.
-- Laatikosta voi ladata STL:n.
-- Kuvien laaduntarkistus on käytettävissä.
-- Aiemman 0.3/0.4-version IndexedDB-tietokannan nimi ja rakenne säilytetty.
-- PWA:n välimuistin versionumero vaihdettu, jotta uusi sivu latautuu.
+UUTTA:
+- Tallennetuista valokuvista selattava ja sormella ohjattava esineen kuvakulmaesikatselu
+- Valokuvien tuonti yksittäisinä JPG/PNG-tiedostoina
+- Säilyttää aiemman scannerpro03 IndexedDB-tietokannan samalla verkkotunnuksella
+- Kamera, 60 kuvan tallennus, terävyystarkistus ja mitoitettu laatikko-STL
 
-Asennus GitHubiin:
-1. Pura ZIP. Lataa viisi tiedostoa (index.html, icon.svg, manifest.webmanifest, sw.js, README.txt) suoraan repositorion juureen.
-2. Vahvista muutokset GitHubissa (Commit changes).
-3. Avaa https://tuomassim-dot.github.io/3DScannerPro/ Chromessa ja päivitä sivu. Odota Pages-julkaisua tarvittaessa.
-4. Jos näet vanhan version, sulje asennettu PWA ja avaa uudelleen tai tyhjennä VAIN sivun välimuisti. Älä poista sivuston tallennustietoja: vanhat kuvat ovat niissä.
+RAJOITUKSET:
+- Valokuvapohjainen esikatselu EI ole fotogrammetrialla laskettu 3D-geometria.
+- STL-tiedosto on käyttäjän mitoilla luotu laatikko, ei skannattu esine.
+- ZIP-tuontia ei ole. Purkaaksesi ZIPin käytä puhelimen tiedostonhallintaa.
 
-Rajoitus: 3D-esikatselu on mittoihin perustuva laatikko, ei valokuvista rekonstruoitu 3D-malli. Tämä ei ole mittalaite.
+ASENNUS:
+1. Lataa kaikki viisi tiedostoa GitHub-repositorion juureen, korvaa samannimiset tiedostot.
+2. Vahvista Commit changes.
+3. Avaa GitHub Pages -osoite HTTPS:llä Chromessa ja päivitä sivu.
+4. Jos vanha PWA näkyy, sulje ja avaa sovellus uudelleen.
+5. Älä poista sivuston tietoja, jos haluat säilyttää aiemmat kuvat.
